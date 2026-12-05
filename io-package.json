@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "news": {
+      "0.1.4": {
+        "en": "added integration tests and fixed syntax error",
+        "de": "neue Integrationstests und Syntaxfehler behoben",
+        "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
+        "pt": "mais testes de integração e erro de sintaxe",
+        "nl": "integratietests toegevoegd en syntaxisfout opgelost",
+        "fr": "tests d'intégration ajoutés et erreur de syntaxe corrigée",
+        "it": "test di integrazione aggiunti e sintassi fissa",
+        "es": "añadió pruebas de integración y corrigió error de sintaxis",
+        "pl": "dodano testy integracyjne i naprawiono błąd składni",
+        "uk": "додані тести інтеграції та виправлена помилка синтаксису",
+        "zh-cn": "添加了集成测试并修复了语法错误"
+      },
       "0.1.3": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
