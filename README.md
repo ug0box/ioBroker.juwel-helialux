@@ -5,16 +5,18 @@
 Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 
 ## Supported Devices
-- **JUWEL HeliaLux SmartControl**
-- **JUWEL Eccoflow Smart**
-- **JUWEL SmartFeed**
-
-## Installation (via npm)
-1. Enable **Expert Mode** in ioBroker Admin.
-2. Go to **Adapters** -> **Install from custom URL** (GitHub cat icon) -> **npm** tab.
-3. Enter `iobroker.juwel-helialux` and click **Install**.
+- **JUWEL HeliaLux SmartControl** (Brightness, RGBW channels, active preset, mode, WiFi RSSI)
+- **JUWEL Eccoflow Smart** (Pump speed %, flow rate l/h, RPM, clean counter, mode)
+- **JUWEL SmartFeed** (Feed chamber status, feed quantity, LED switch, status)
 
 ## Changelog
+<!--
+    Placeholder for the next version (at the beginning of the line):
+    ### **WORK IN PROGRESS**
+-->
+### **WORK IN PROGRESS**
+* (ug0box) fixed timer handling and updated adapter metadata for repository check
+
 ### 0.1.1 (2026-12-05)
 * (ug0box) updated README installation instructions
 
@@ -22,4 +24,7 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 * (ug0box) initial release
 
 ## License
-Apache-2.0
+Licensed under the [Apache License, Version 2.0](LICENSE).
+
+Copyright (c) 2026 Alf <Virus2k12@gmail.com>
+

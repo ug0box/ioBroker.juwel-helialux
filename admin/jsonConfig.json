@@ -10,12 +10,23 @@
           "type": "text",
           "label": "E-Mail (MyJUWEL)",
           "placeholder": "name@example.com",
-          "help": "E-Mail-Adresse für MyJUWEL Cloud Login"
+          "help": "E-Mail-Adresse für MyJUWEL Cloud Login",
+          "xs": 12,
+          "sm": 12,
+          "md": 6,
+          "lg": 4,
+          "xl": 4
         },
         "password": {
           "type": "password",
           "label": "Passwort (MyJUWEL)",
-          "help": "Passwort für MyJUWEL Cloud Login"
+          "help": "Passwort für MyJUWEL Cloud Login",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 6,
+          "lg": 4,
+          "xl": 4
         },
         "pollInterval": {
           "type": "number",
@@ -23,9 +34,16 @@
           "default": 30,
           "min": 10,
           "max": 300,
-          "help": "Wie oft die Daten von der Cloud abgefragt werden. Geräte werden automatisch aus der Cloud importiert."
+          "help": "Wie oft die Daten von der Cloud abgefragt werden. Geräte werden automatisch aus der Cloud importiert.",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 6,
+          "lg": 4,
+          "xl": 4
         }
       }
     }
   }
 }
+

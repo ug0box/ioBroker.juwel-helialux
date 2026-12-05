@@ -2,53 +2,6 @@
   "common": {
     "name": "juwel-helialux",
     "version": "0.1.1",
-    "titleLang": {
-      "en": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
-      "de": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)"
-    },
-    "desc": {
-      "en": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow pumps, SmartFeed) into ioBroker",
-      "de": "Einbindung von MyJUWEL Cloud-Geräten (HeliaLux SmartControl, Eccoflow Pumpen, SmartFeed) in ioBroker"
-    },
-    "authors": [
-      "Alf"
-    ],
-    "keywords": [
-      "juwel",
-      "helialux",
-      "eccoflow",
-      "smartfeed",
-      "aquarium"
-    ],
-    "licenseInformation": {
-      "license": "Apache-2.0",
-      "type": "free"
-    },
-    "platform": "Javascript/Node.js",
-    "main": "main.js",
-    "icon": "juwel-helialux.png",
-    "enabled": true,
-    "extIcon": "https://githubusercontent.com/ug0box/ioBroker.juwel-helialux/main/admin/juwel-helialux.png",
-    "readme": "https://github.com/ug0box/ioBroker.juwel-helialux/blob/main/README.md",
-    "loglevel": "info",
-    "mode": "daemon",
-    "type": "lighting",
-    "compact": true,
-    "connectionType": "cloud",
-    "dataSource": "poll",
-    "adminUI": {
-      "config": "json"
-    },
-    "dependencies": [
-      {
-        "js-controller": ">=6.0.0"
-      }
-    ],
-    "globalDependencies": [
-      {
-        "admin": ">=7.0.0"
-      }
-    ],
     "news": {
       "0.1.1": {
         "en": "updated README installation instructions",
@@ -62,8 +15,86 @@
         "pl": "zaktualizowane instrukcje instalacji README",
         "uk": "оновлені інструкції по установці README",
         "zh-cn": "更新了 README 安装说明"
+      },
+      "0.1.0": {
+        "en": "initial release",
+        "de": "Erstveröffentlichung",
+        "ru": "первый выпуск",
+        "pt": "lançamento inicial",
+        "nl": "eerste release",
+        "fr": "version initiale",
+        "it": "versione iniziale",
+        "es": "versión inicial",
+        "pl": "pierwsze wydanie",
+        "uk": "початковий випуск",
+        "zh-cn": "首次发布"
       }
-    }
+    },
+    "titleLang": {
+      "en": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "de": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "ru": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "pt": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "nl": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "fr": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "it": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "es": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "pl": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "uk": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "zh-cn": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)"
+    },
+    "desc": {
+      "en": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow pumps, SmartFeed) into ioBroker",
+      "de": "Einbindung von MyJUWEL Cloud-Geräten (HeliaLux SmartControl, Eccoflow Pumpen, SmartFeed) in ioBroker",
+      "ru": "Интеграция устройств MyJUWEL Cloud (HeliaLux SmartControl, насосы Eccoflow, SmartFeed) в ioBroker",
+      "pt": "Integração de dispositivos MyJUWEL Cloud (HeliaLux SmartControl, bombas Eccoflow, SmartFeed) no ioBroker",
+      "nl": "Integratie van MyJUWEL Cloud-apparaten (HeliaLux SmartControl, Eccoflow-pompen, SmartFeed) in ioBroker",
+      "fr": "Intégration des appareils MyJUWEL Cloud (HeliaLux SmartControl, pompes Eccoflow, SmartFeed) dans ioBroker",
+      "it": "Integrazione dei dispositivi MyJUWEL Cloud (HeliaLux SmartControl, pompe Eccoflow, SmartFeed) in ioBroker",
+      "es": "Integración de dispositivos MyJUWEL Cloud (HeliaLux SmartControl, bombas Eccoflow, SmartFeed) en ioBroker",
+      "pl": "Integracja urządzeń MyJUWEL Cloud (HeliaLux SmartControl, pompy Eccoflow, SmartFeed) z ioBroker",
+      "uk": "Інтеграція пристроїв MyJUWEL Cloud (HeliaLux SmartControl, насоси Eccoflow, SmartFeed) в ioBroker",
+      "zh-cn": "将 MyJUWEL Cloud 设备（HeliaLux SmartControl、Eccoflow 水泵、SmartFeed）集成到 ioBroker 中"
+    },
+    "authors": [
+      "Alf <Virus2k12@gmail.com>"
+    ],
+    "keywords": [
+      "juwel",
+      "helialux",
+      "eccoflow",
+      "smartfeed",
+      "aquarium"
+    ],
+    "licenseInformation": {
+      "license": "Apache-2.0",
+      "type": "free"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "juwel-helialux.png",
+    "enabled": true,
+    "extIcon": "https://githubusercontent.com",
+    "readme": "https://github.com/ug0box/ioBroker.juwel-helialux/blob/main/README.md",
+    "loglevel": "info",
+    "mode": "daemon",
+    "type": "lighting",
+    "compact": true,
+    "connectionType": "cloud",
+    "dataSource": "poll",
+    "tier": 3,
+    "adminUI": {
+      "config": "json"
+    },
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.11"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.6.17"
+      }
+    ]
   },
   "encryptedNative": [
     "password"
@@ -101,3 +132,4 @@
     }
   ]
 }
+

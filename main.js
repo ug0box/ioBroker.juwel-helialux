@@ -40,14 +40,19 @@ class JuwelHeliaLux extends Adapter {
         }
     }
 
-    async onUnload(callback) {
-        if (this.pollTimer) {
-            clearInterval(this.pollTimer);
-            this.pollTimer = null;
+       async onUnload(callback) {
+        try {
+            if (this.pollTimer) {
+                this.clearInterval(this.pollTimer);
+                this.pollTimer = null;
+            }
+            await this.setStateAsync("info.connection", false, true);
+            callback();
+        } catch (e) {
+            callback();
         }
-        await this.setStateAsync("info.connection", false, true);
-        callback();
     }
+
 
     async login() {
         const response = await fetch(`${API_BASE}/auth/login`, {
@@ -98,11 +103,15 @@ class JuwelHeliaLux extends Adapter {
         this.log.info(`Discovered ${Object.keys(this.devices).length} MyJUWEL device(s)`);
     }
 
-    startPolling() {
-        if (this.pollTimer) clearInterval(this.pollTimer);
+    
+    }    startPolling() {
+        if (this.pollTimer) {
+            this.clearInterval(this.pollTimer);
+        }
         this.pollAllDevices();
-        this.pollTimer = setInterval(() => this.pollAllDevices(), this.pollInterval);
+        this.pollTimer = this.setInterval(() => this.pollAllDevices(), this.pollInterval);
     }
+
 
     async pollAllDevices() {
         for (const device of Object.values(this.devices)) {
