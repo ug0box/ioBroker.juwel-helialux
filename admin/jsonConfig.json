@@ -1,0 +1,31 @@
+{
+  "i18n": {},
+  "type": "tabs",
+  "items": {
+    "mainTab": {
+      "type": "panel",
+      "label": "Hauptkonfiguration",
+      "items": {
+        "email": {
+          "type": "text",
+          "label": "E-Mail (MyJUWEL)",
+          "placeholder": "name@example.com",
+          "help": "E-Mail-Adresse für MyJUWEL Cloud Login"
+        },
+        "password": {
+          "type": "password",
+          "label": "Passwort (MyJUWEL)",
+          "help": "Passwort für MyJUWEL Cloud Login"
+        },
+        "pollInterval": {
+          "type": "number",
+          "label": "Abfrageintervall (Sekunden)",
+          "default": 30,
+          "min": 10,
+          "max": 300,
+          "help": "Wie oft die Daten von der Cloud abgefragt werden. Geräte werden automatisch aus der Cloud importiert."
+        }
+      }
+    }
+  }
+}

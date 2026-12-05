@@ -1,0 +1,88 @@
+{
+  "common": {
+    "name": "juwel-helialux",
+    "version": "0.1.0",
+    "titleLang": {
+      "en": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
+      "de": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)"
+    },
+    "desc": {
+      "en": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow pumps, SmartFeed) into ioBroker",
+      "de": "Einbindung von MyJUWEL Cloud-Geräten (HeliaLux SmartControl, Eccoflow Pumpen, SmartFeed) in ioBroker"
+    },
+    "authors": [
+      "Alf"
+    ],
+    "keywords": [
+      "juwel",
+      "helialux",
+      "eccoflow",
+      "smartfeed",
+      "aquarium"
+    ],
+    "licenseInformation": {
+      "license": "Apache-2.0",
+      "type": "free"
+    },
+    "platform": "Javascript/Node.js",
+    "main": "main.js",
+    "icon": "juwel-helialux.png",
+    "enabled": true,
+    "extIcon": "https://githubusercontent.com",
+    "readme": "https://github.com",
+    "loglevel": "info",
+    "mode": "daemon",
+    "type": "lighting",
+    "compact": true,
+    "connectionType": "cloud",
+    "dataSource": "poll",
+    "adminUI": {
+      "config": "json"
+    },
+    "dependencies": [
+      {
+        "js-controller": ">=6.0.0"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.0.0"
+      }
+    ]
+  },
+  "encryptedNative": [
+    "password"
+  ],
+  "protectedNative": [
+    "password"
+  ],
+  "native": {
+    "email": "",
+    "password": "",
+    "pollInterval": 30
+  },
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Information"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "role": "indicator.connected",
+        "name": "Device or service connected",
+        "type": "boolean",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    }
+  ]
+}

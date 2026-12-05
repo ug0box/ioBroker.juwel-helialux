@@ -1,0 +1,34 @@
+{
+  "name": "iobroker.juwel-helialux",
+  "version": "0.1.0",
+  "description": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow, SmartFeed) into ioBroker",
+  "author": "Alf",
+  "license": "Apache-2.0",
+  "keywords": [
+    "iobroker",
+    "juwel",
+    "helialux",
+    "eccoflow",
+    "smartfeed",
+    "aquarium",
+    "lighting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.2.3"
+  },
+  "main": "main.js",
+  "files": [
+    "admin/",
+    "io-package.json",
+    "main.js",
+    "LICENSE",
+    "README.md"
+  ]
+}
