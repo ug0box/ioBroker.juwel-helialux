@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "news": {
+      "0.1.2": {
+        "en": "fixed timer handling and updated adapter metadata for repository check",
+        "de": "fester Timer und neue Adaptermetadaten für Repository-Check",
+        "ru": "исправлена обработка таймера и обновлены метаданные адаптера для проверки репозитория",
+        "pt": "timer fixo e metadados atualizados para checar o repositório",
+        "nl": "verwerking van een vaste timer en bijgewerkte metagegevens van de adapter voor controle van de repository",
+        "fr": "gestion du timer et mise à jour des métadonnées de l'adaptateur pour vérifier le dépôt",
+        "it": "gestione a timer fisso e metadati aggiornati per il controllo del deposito",
+        "es": "gestión de tiempo fijo y metadatos de adaptador actualizados para comprobar el almacén",
+        "pl": "stała obsługa timera i zaktualizowane metadane adaptera do sprawdzania repozytorium",
+        "uk": "фіксована обробка таймера та оновлені метадані адаптера для перевірки сховища",
+        "zh-cn": "修复了计时器处理并更新了用于存储库检查的适配器元数据"
+      },
       "0.1.1": {
         "en": "updated README installation instructions",
         "de": "README-Installationsanleitung aktualisiert",
@@ -132,4 +145,3 @@
     }
   ]
 }
-

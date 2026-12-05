@@ -1,6 +1,6 @@
 {
   "name": "iobroker.juwel-helialux",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow, SmartFeed) into ioBroker",
   "author": "Alf <Virus2k12@gmail.com>",
   "license": "Apache-2.0",
@@ -46,4 +46,3 @@
     "mocha": "^11.7.5"
   }
 }
-
