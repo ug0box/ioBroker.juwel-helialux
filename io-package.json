@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "titleLang": {
       "en": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)",
       "de": "MyJUWEL Cloud (HeliaLux, Eccoflow, SmartFeed)"
@@ -48,7 +48,22 @@
       {
         "admin": ">=7.0.0"
       }
-    ]
+    ],
+    "news": {
+      "0.1.1": {
+        "en": "updated README installation instructions",
+        "de": "README-Installationsanleitung aktualisiert",
+        "ru": "обновленные инструкции по установке README",
+        "pt": "instruções de instalação do README atualizadas",
+        "nl": "bijgewerkte README-installatie-instructies",
+        "fr": "instructions d'installation README mises à jour",
+        "it": "istruzioni di installazione README aggiornate",
+        "es": "instrucciones de instalación README actualizadas",
+        "pl": "zaktualizowane instrukcje instalacji README",
+        "uk": "оновлені інструкції по установці README",
+        "zh-cn": "更新了 README 安装说明"
+      }
+    }
   },
   "encryptedNative": [
     "password"

@@ -15,7 +15,7 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 3. Enter `iobroker.juwel-helialux` and click **Install**.
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 0.1.1 (2026-12-05)
 * (ug0box) updated README installation instructions
 
 ### 0.1.0 (2026-12-05)
@@ -23,4 +23,3 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 
 ## License
 Apache-2.0
-
