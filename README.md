@@ -12,7 +12,7 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 ## Installation (via ioBroker Custom URL)
 1. Enable **Expert Mode** in ioBroker Admin.
 2. Go to **Adapters** -> click the **Install from custom URL** (GitHub cat icon) -> select tab **GitHub** (or **Custom**).
-3. Enter `https://github.com` and click **Install**.
+3. Enter `https://github.com/ug0box/ioBroker.juwel-helialux` and click **Install**.
 4. Create an instance and enter your **MyJUWEL** email and password.
 
 ## License
