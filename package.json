@@ -16,7 +16,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/ug0box/ioBroker.juwel-helialux.git"
+    "url": "https://github.com"
   },
   "engines": {
     "node": ">=22"
@@ -27,8 +27,9 @@
   "main": "main.js",
   "scripts": {
     "test": "npm run test:js && npm run test:package",
-    "test:js": "mocha test/unit.js --exit",
-    "test:package": "mocha test/package.js --exit",
+    "test:js": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/unit.js --exit",
+    "test:package": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/package.js --exit",
+    "test:integration": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/integration.js --exit",
     "release": "release-script"
   },
   "files": [
@@ -42,7 +43,6 @@
     "@alcalzone/release-script": "^5.2.1",
     "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
     "@alcalzone/release-script-plugin-license": "^5.2.2",
-    "@iobroker/testing": "^6.3.2",
-    "mocha": "^11.7.5"
+    "@iobroker/testing": "^6.3.2"
   }
 }

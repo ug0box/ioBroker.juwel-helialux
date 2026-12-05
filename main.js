@@ -103,8 +103,7 @@ class JuwelHeliaLux extends Adapter {
         this.log.info(`Discovered ${Object.keys(this.devices).length} MyJUWEL device(s)`);
     }
 
-    
-    }    startPolling() {
+        startPolling() {
         if (this.pollTimer) {
             this.clearInterval(this.pollTimer);
         }
