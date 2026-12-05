@@ -17,3 +17,10 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 
 ## License
 Apache-2.0
+
+## Installation (via npm)
+
+1. Enable **Expert Mode** in ioBroker Admin.
+2. Go to **Adapters** -> click **Install from custom URL** (GitHub cat icon) -> select the **npm** tab.
+3. Enter `iobroker.juwel-helialux` and click **Install**.
+4. Create an instance and enter your **MyJUWEL** email and password.
