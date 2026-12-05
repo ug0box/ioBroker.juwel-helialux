@@ -15,8 +15,8 @@
     "lighting"
   ],
   "repository": {
-    "type": "git",
-    "url": "https://github.com"
+  "type": "git",
+  "url": "https://github.com/ug0box/ioBroker.juwel-helialux.git"
   },
   "engines": {
     "node": ">=22"

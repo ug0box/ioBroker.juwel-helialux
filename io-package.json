@@ -99,7 +99,7 @@
     "platform": "Javascript/Node.js",
     "icon": "juwel-helialux.png",
     "enabled": true,
-    "extIcon": "https://githubusercontent.com",
+    "extIcon": "https://raw.githubusercontent.com/ug0box/ioBroker.juwel-helialux/main/admin/juwel-helialux.png",
     "readme": "https://github.com/ug0box/ioBroker.juwel-helialux/blob/main/README.md",
     "loglevel": "info",
     "mode": "daemon",
