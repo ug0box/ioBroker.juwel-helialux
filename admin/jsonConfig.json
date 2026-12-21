@@ -41,6 +41,33 @@
           "md": 6,
           "lg": 4,
           "xl": 4
+        },
+        "cleanPumpIntervalDays": {
+          "type": "number",
+          "label": "Clean-Pump-Intervall (Tage)",
+          "default": 30,
+          "min": 1,
+          "max": 365,
+          "help": "Wartungsintervall der Pumpenreinigung in Tagen. Daraus werden verbleibende Tage und Prozent-Anteil berechnet.",
+          "newLine": true,
+          "xs": 12,
+          "sm": 12,
+          "md": 6,
+          "lg": 4,
+          "xl": 4
+        },
+        "impellerIntervalDays": {
+          "type": "number",
+          "label": "Impeller-Intervall (Tage)",
+          "default": 365,
+          "min": 1,
+          "max": 1825,
+          "help": "Wartungsintervall für den Impellerwechsel in Tagen. Daraus werden verbleibende Tage und Prozent-Anteil berechnet.",
+          "xs": 12,
+          "sm": 12,
+          "md": 6,
+          "lg": 4,
+          "xl": 4
         }
       }
     }

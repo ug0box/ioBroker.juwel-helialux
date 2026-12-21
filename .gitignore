@@ -2,3 +2,5 @@ node_modules/
 .DS_Store
 *.tgz
 .commitinfo
+Screenshots/
+user_data_export_*.json

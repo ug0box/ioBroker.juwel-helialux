@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "news": {
+      "0.1.6": {
+        "en": "EccoFlow water temperature now in °C (tenth-degree scaling, 255 sentinel), maintenance intervals for clean_pump and impeller as configurable days with remaining-days/percent DPs, speed_lph/speed_rpm from raw values, HeliaLux power_on fix and many additional read-only DPs (night mode, power profile, presets, feeder status)",
+        "de": "EccoFlow-Wassertemperatur jetzt in °C (Zehntelgrad-Skalierung, 255 = kein Wert), Wartungsintervalle für clean_pump und Impeller als konfigurierbare Tage mit Resttagen/Prozent-DPs, speed_lph/speed_rpm aus Rohwerten, HeliaLux power_on-Fix und viele zusätzliche read-only DPs (Nachtmodus, Power-Profil, Presets, Feeder-Status)"
+      },
       "0.1.5": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
@@ -157,7 +161,9 @@
   "native": {
     "email": "",
     "password": "",
-    "pollInterval": 30
+    "pollInterval": 30,
+    "cleanPumpIntervalDays": 30,
+    "impellerIntervalDays": 365
   },
   "objects": [],
   "instanceObjects": [
