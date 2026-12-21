@@ -4,36 +4,32 @@
     "version": "0.1.8",
     "news": {
       "0.1.8": {
-        "en": "added screenshots to README",
-        "de": "fügte Screenshots zu README",
-        "ru": "добавлены скриншоты в README",
-        "pt": "adicionou imagens ao README",
-        "nl": "schermafbeeldingen toegevoegd aan README",
-        "fr": "a ajouté des captures au README",
-        "it": "ha aggiunto foto a README",
-        "es": "añadió capturas a README",
+        "en": "Added screenshots to README",
+        "de": "Screenshots zur README hinzugefügt",
+        "ru": "Добавлены скриншоты в README",
+        "pt": "Adicionadas capturas de tela ao README",
+        "nl": "Schermafbeeldingen toegevoegd aan README",
+        "fr": "Ajout de captures d'écran au README",
+        "it": "Aggiunti screenshot al README",
+        "es": "Se agregaron capturas de pantalla al README",
         "pl": "Dodano zrzuty ekranu do README",
-        "uk": "додані скріншоти до README",
-        "zh-cn": "在 README 中添加了屏幕截图"
-      },
+        "uk": "Додано скріншоти до README",
+        "zh-cn": "在 README 中添加了截图"
+    
       "0.1.7": {
-        "en": "einige Bugfixes sowie mehrere DP hinzugefügt",
-        "de": "some bugfixes and several DP added",
-        "ru": "Некоторые исправления, в том числе добавлено несколько DP",
-        "pt": "alguns bugfixes e adicionou mais DP",
-        "nl": "enkele bugfixes sowie mehrere DP inzugefügt",
-        "fr": "quelques bugs et plusieurs DP ajoutés",
-        "it": "alcuni bugfix così ha aggiunto più DP",
-        "es": "Einige Bugfixes sowie mehrere DP hinzugefügt",
-        "pl": "niektóre poprawki błędów, jak dodano więcej DP",
-        "uk": "деякі виправлення помилок, оскільки додано кілька DP",
-        "zh-cn": "一些错误修复了更多的 DP"
-      },
-      "0.1.6": {
-        "en": "EccoFlow water temperature now in °C (tenth-degree scaling, 255 sentinel), maintenance intervals for clean_pump and impeller as configurable days with remaining-days/percent DPs, speed_lph/speed_rpm from raw values, HeliaLux power_on fix and many additional read-only DPs (night mode, power profile, presets, feeder status)",
-        "de": "EccoFlow-Wassertemperatur jetzt in °C (Zehntelgrad-Skalierung, 255 = kein Wert), Wartungsintervalle für clean_pump und Impeller als konfigurierbare Tage mit Resttagen/Prozent-DPs, speed_lph/speed_rpm aus Rohwerten, HeliaLux power_on-Fix und viele zusätzliche read-only DPs (Nachtmodus, Power-Profil, Presets, Feeder-Status)"
-      },
-      "0.1.5": {
+        "en": "Some bug fixes and added several data points",
+        "de": "Einige Bugfixes sowie mehrere DP hinzugefügt",
+        "ru": "Некоторые исправления ошибок и добавлено несколько точек данных",
+        "pt": "Algumas correções de bugs e adição de vários pontos de dados",
+        "nl": "Enkele bugfixes en meerdere datapunten toegevoegd",
+        "fr": "Quelques corrections de bogues et ajout de plusieurs points de données",
+        "it": "Alcune correzioni di bug e aggiunti diversi punti dati",
+        "es": "Algunas correcciones de errores y se agregaron varios puntos de datos",
+        "pl": "Kilka poprawek błędów i dodano kilka punktów danych",
+        "uk": "Деякі виправлення помилок та додано кілька точок даних",
+        "zh-cn": "一些错误修复并添加了多个数据点"
+    
+     "0.1.5": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
         "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",

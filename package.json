@@ -4,7 +4,11 @@
   "description": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow, SmartFeed) into ioBroker",
   "author": "Alf <Virus2k12@gmail.com>",
   "license": "Apache-2.0",
-  "keywords": [
+  "os": [
+    "linux"
+    "win32"
+  ],
+  "keywords": [ 
     "ioBroker",
     "iobroker",
     "juwel",
