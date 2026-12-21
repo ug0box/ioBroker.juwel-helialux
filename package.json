@@ -5,7 +5,7 @@
   "author": "Alf <Virus2k12@gmail.com>",
   "license": "Apache-2.0",
   "os": [
-    "linux"
+    "linux",
     "win32"
   ],
   "keywords": [ 
