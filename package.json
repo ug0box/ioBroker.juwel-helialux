@@ -1,6 +1,6 @@
 {
   "name": "iobroker.juwel-helialux",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Integration of MyJUWEL Cloud devices (HeliaLux SmartControl, Eccoflow, SmartFeed) into ioBroker",
   "author": "Alf <Virus2k12@gmail.com>",
   "license": "Apache-2.0",
@@ -28,7 +28,7 @@
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3"
   },
-    "main": "main.js",
+  "main": "main.js",
   "scripts": {
     "test": "npm run test:js && npm run test:package",
     "test:js": "mocha test/unit.js --exit",

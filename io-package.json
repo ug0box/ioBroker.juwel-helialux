@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.10",
+    "version": "0.1.11",
     "news": {
+      "0.1.11": {
+        "en": "fixed mocha path in package.json test scripts",
+        "de": "Mokka-Pfad in package.json-Testskripten behoben",
+        "ru": "фиксированный путь mocha в тестовых скриптах package.json",
+        "pt": "caminho mocha fixo no teste package.json",
+        "nl": "mokka-pad opgelost in package.json-testscripts",
+        "fr": "chemin Mocha fixe dans les scripts de test package.json",
+        "it": "percorso moka fisso nei test package.json",
+        "es": "ruta moca fija en package.json test scripts",
+        "pl": "poprawiono ścieżkę mocha w skryptach testowych package.json",
+        "uk": "виправлений шлях мокко в тестових скриптах package.json",
+        "zh-cn": "修复了 package.json 测试脚本中的摩卡路径"
+      },
       "0.1.10": {
         "en": "updated @iobroker/testing dependency and adapter icon",
         "de": "@iobroker /testing Dependance und Adaptersymbol aktualisiert",
@@ -69,19 +82,6 @@
         "zh-cn": "添加了集成测试并修复了语法错误"
       },
       "0.1.4": {
-        "en": "added integration tests and fixed syntax error",
-        "de": "neue Integrationstests und Syntaxfehler behoben",
-        "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
-        "pt": "mais testes de integração e erro de sintaxe",
-        "nl": "integratietests toegevoegd en syntaxisfout opgelost",
-        "fr": "tests d'intégration ajoutés et erreur de syntaxe corrigée",
-        "it": "test di integrazione aggiunti e sintassi fissa",
-        "es": "añadió pruebas de integración y corrigió error de sintaxis",
-        "pl": "dodano testy integracyjne i naprawiono błąd składni",
-        "uk": "додані тести інтеграції та виправлена помилка синтаксису",
-        "zh-cn": "添加了集成测试并修复了语法错误"
-      },
-      "0.1.3": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
         "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
