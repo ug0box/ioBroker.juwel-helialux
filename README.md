@@ -14,6 +14,8 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
 ### 0.1.5 (2026-12-05)
 * (ug0box) added integration tests and fixed syntax error
 
