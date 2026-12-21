@@ -15,7 +15,7 @@
         "pl": "Dodano zrzuty ekranu do README",
         "uk": "Додано скріншоти до README",
         "zh-cn": "在 README 中添加了截图"
-    
+    },
       "0.1.7": {
         "en": "Some bug fixes and added several data points",
         "de": "Einige Bugfixes sowie mehrere DP hinzugefügt",
@@ -28,7 +28,7 @@
         "pl": "Kilka poprawek błędów i dodano kilka punktów danych",
         "uk": "Деякі виправлення помилок та додано кілька точок даних",
         "zh-cn": "一些错误修复并添加了多个数据点"
-    
+    },
      "0.1.5": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
