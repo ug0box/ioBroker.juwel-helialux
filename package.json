@@ -28,12 +28,12 @@
   "dependencies": {
     "@iobroker/adapter-core": "^3.4.3"
   },
-  "main": "main.js",
+    "main": "main.js",
   "scripts": {
     "test": "npm run test:js && npm run test:package",
-    "test:js": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/unit.js --exit",
-    "test:package": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/package.js --exit",
-    "test:integration": "node node_modules/@iobroker/testing/node_modules/mocha/bin/mocha.js test/integration.js --exit",
+    "test:js": "mocha test/unit.js --exit",
+    "test:package": "mocha test/package.js --exit",
+    "test:integration": "mocha test/integration.js --exit",
     "release": "release-script"
   },
   "files": [
