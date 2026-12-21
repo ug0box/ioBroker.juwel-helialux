@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.9",
+    "version": "0.1.10",
     "news": {
+      "0.1.10": {
+        "en": "updated @iobroker/testing dependency and adapter icon",
+        "de": "@iobroker /testing Dependance und Adaptersymbol aktualisiert",
+        "ru": "обновлена зависимость @iobroker /testing и значок адаптера",
+        "pt": "atualizou a dependência @iobroker /testing e o ícone",
+        "nl": "bijgewerkt @iobroker /testafhankelijkheid en adapterpictogram",
+        "fr": "icône @iobroker /testing mise à jour de la dépendance et de l'adaptateur",
+        "it": "Dipendenza @iobroker /testing e icona adattatore",
+        "es": "actualizó el icono de dependencia y adaptador @iobroker /testing",
+        "pl": "zaktualizowano @iobroker /testowanie zależności i ikony adaptera",
+        "uk": "оновлено @iobroker /тестування залежності та значок адаптера",
+        "zh-cn": "已更新 @iobroker /testing 依赖项和适配器图标"
+      },
       "0.1.9": {
         "en": "updated adapter metadata for repository check",
         "de": "Adaptermetadaten für Repository-Check aktualisiert",
@@ -80,19 +93,6 @@
         "pl": "dodano testy integracyjne i naprawiono błąd składni",
         "uk": "додані тести інтеграції та виправлена помилка синтаксису",
         "zh-cn": "添加了集成测试并修复了语法错误"
-      },
-      "0.1.2": {
-        "en": "fixed timer handling and updated adapter metadata for repository check",
-        "de": "fester Timer und neue Adaptermetadaten für Repository-Check",
-        "ru": "исправлена обработка таймера и обновлены метаданные адаптера для проверки репозитория",
-        "pt": "timer fixo e metadados atualizados para checar o repositório",
-        "nl": "verwerking van een vaste timer en bijgewerkte metagegevens van de adapter voor controle van de repository",
-        "fr": "gestion du timer et mise à jour des métadonnées de l'adaptateur pour vérifier le dépôt",
-        "it": "gestione a timer fisso e metadati aggiornati per il controllo del deposito",
-        "es": "gestión de tiempo fijo y metadatos de adaptador actualizados para comprobar el almacén",
-        "pl": "stała obsługa timera i zaktualizowane metadane adaptera do sprawdzania repozytorium",
-        "uk": "фіксована обробка таймера та оновлені метадані адаптера для перевірки сховища",
-        "zh-cn": "修复了计时器处理并更新了用于存储库检查的适配器元数据"
       }
     },
     "titleLang": {
