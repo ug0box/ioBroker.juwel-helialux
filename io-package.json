@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.8",
+    "version": "0.1.9",
     "news": {
+      "0.1.9": {
+        "en": "updated adapter metadata for repository check",
+        "de": "Adaptermetadaten für Repository-Check aktualisiert",
+        "ru": "обновленные метаданные адаптера для проверки репозитория",
+        "pt": "metadados atualizados do adaptador",
+        "nl": "bijgewerkte metagegevens van de adapter voor controle van de repository",
+        "fr": "métadonnées de l'adaptateur mises à jour pour le dépôt",
+        "it": "metadati adattatori aggiornati per l'archivio",
+        "es": "actualizó los metadatos del adaptador para ver el almacén",
+        "pl": "zaktualizowane metadane adaptera do sprawdzania repozytorium",
+        "uk": "оновлені метадані адаптера для перевірки сховища",
+        "zh-cn": "更新了用于存储库检查的适配器元数据"
+      },
       "0.1.8": {
         "en": "Added screenshots to README",
         "de": "Screenshots zur README hinzugefügt",
@@ -15,7 +28,7 @@
         "pl": "Dodano zrzuty ekranu do README",
         "uk": "Додано скріншоти до README",
         "zh-cn": "在 README 中添加了截图"
-    },
+      },
       "0.1.7": {
         "en": "Some bug fixes and added several data points",
         "de": "Einige Bugfixes sowie mehrere DP hinzugefügt",
@@ -28,8 +41,8 @@
         "pl": "Kilka poprawek błędów i dodano kilka punktów danych",
         "uk": "Деякі виправлення помилок та додано кілька точок даних",
         "zh-cn": "一些错误修复并添加了多个数据点"
-    },
-     "0.1.5": {
+      },
+      "0.1.5": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
         "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
