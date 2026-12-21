@@ -9,6 +9,20 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
 - **JUWEL Eccoflow Smart** (Pump speed %, flow rate l/h, RPM, clean counter, mode)
 - **JUWEL SmartFeed** (Feed chamber status, feed quantity, LED switch, status)
 
+## Screenshots
+
+### Datenpunkte in ioBroker
+### Objects in ioBroker
+![ioBroker Objekte](docs/img/1.png)
+
+![ioBroker Objekte](docs/img/2.png)
+
+![ioBroker Objekte](docs/img/3.png)
+
+![ioBroker Objekte](docs/img/4.png)
+
+
+
 ## Changelog
 <!--
     Placeholder for the next version (at the beginning of the line):
