@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "news": {
+      "0.1.7": {
+        "en": "einige Bugfixes sowie mehrere DP hinzugefügt",
+        "de": "some bugfixes and several DP added",
+        "ru": "Некоторые исправления, в том числе добавлено несколько DP",
+        "pt": "alguns bugfixes e adicionou mais DP",
+        "nl": "enkele bugfixes sowie mehrere DP inzugefügt",
+        "fr": "quelques bugs et plusieurs DP ajoutés",
+        "it": "alcuni bugfix così ha aggiunto più DP",
+        "es": "Einige Bugfixes sowie mehrere DP hinzugefügt",
+        "pl": "niektóre poprawki błędów, jak dodano więcej DP",
+        "uk": "деякі виправлення помилок, оскільки додано кілька DP",
+        "zh-cn": "一些错误修复了更多的 DP"
+      },
       "0.1.6": {
         "en": "EccoFlow water temperature now in °C (tenth-degree scaling, 255 sentinel), maintenance intervals for clean_pump and impeller as configurable days with remaining-days/percent DPs, speed_lph/speed_rpm from raw values, HeliaLux power_on fix and many additional read-only DPs (night mode, power profile, presets, feeder status)",
         "de": "EccoFlow-Wassertemperatur jetzt in °C (Zehntelgrad-Skalierung, 255 = kein Wert), Wartungsintervalle für clean_pump und Impeller als konfigurierbare Tage mit Resttagen/Prozent-DPs, speed_lph/speed_rpm aus Rohwerten, HeliaLux power_on-Fix und viele zusätzliche read-only DPs (Nachtmodus, Power-Profil, Presets, Feeder-Status)"
@@ -71,19 +84,6 @@
         "pl": "zaktualizowane instrukcje instalacji README",
         "uk": "оновлені інструкції по установці README",
         "zh-cn": "更新了 README 安装说明"
-      },
-      "0.1.0": {
-        "en": "initial release",
-        "de": "Erstveröffentlichung",
-        "ru": "первый выпуск",
-        "pt": "lançamento inicial",
-        "nl": "eerste release",
-        "fr": "version initiale",
-        "it": "versione iniziale",
-        "es": "versión inicial",
-        "pl": "pierwsze wydanie",
-        "uk": "початковий випуск",
-        "zh-cn": "首次发布"
       }
     },
     "titleLang": {
