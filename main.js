@@ -2,7 +2,7 @@
 
 const { Adapter } = require("@iobroker/adapter-core");
 
-const API_BASE = "https://qconnex.io";
+const API_BASE = "https://app-api.prod.qconnex.io";
 
 class JuwelHeliaLux extends Adapter {
     constructor(options = {}) {
