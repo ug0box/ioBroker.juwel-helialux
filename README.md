@@ -41,13 +41,12 @@ Open the adapter instance settings in ioBroker and configure the following param
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 0.1.14 (2026-12-22)
 - (ug0box) translated README and admin UI into English and added i18n translations
 - (ug0box) added `unreachable` state with role `indicator.maintenance.unreach`
 - (ug0box) added request timeouts, sequential polling, and sanitized device IDs
 
-### 0.1.13 (2026-12-22) 
+### 0.1.13 (2026-12-22)
 
 ### 0.1.13 (2026-12-22) 
 - (ug0box) fixed API_BASE URL
@@ -92,4 +91,3 @@ Open the adapter instance settings in ioBroker and configure the following param
 Licensed under the [Apache License, Version 2.0](LICENSE).
 
 Copyright (c) 2026 Alf <Virus2k12@gmail.com>
-

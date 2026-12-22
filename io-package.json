@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.13",
+    "version": "0.1.14",
     "news": {
+      "0.1.14": {
+        "en": "translated README and admin UI into English and added i18n translations\nadded `unreachable` state with role `indicator.maintenance.unreach`\nadded request timeouts, sequential polling, and sanitized device IDs",
+        "de": "hat README und Admin-UI ins Englische übersetzt und i18n hinzugefügt\nStatus „unerreichbar“ mit Rolle „indicator.maintenance.unreach“ hinzugefügt\nAbfrage-Timeouts, Abfragen und gesäuberte Geräte-IDs hinzugefügt",
+        "ru": "перевел README и пользовательский интерфейс администратора на английский язык и добавил переводы i18n\nдобавлено состояние «недостижимо» с ролью `indicator.maintenance.unreach`\nдобавлены тайм-ауты запросов, последовательный опрос и очищенные идентификаторы устройств",
+        "pt": "traduziu README e admin UI para inglês e adicionou traduções i18n\nadicionou o estado `inalcançável` com a função `indicator.maintenance.unreach`\nadicionou tempos limite de solicitação, sondagem e IDs higienizados",
+        "nl": "vertaalde README- en admin-gebruikersinterface naar het Engels en i18n-vertalingen toegevoegd\nstatus `unreachable` toegevoegd met de rol `indicator.maintenance.unreach`\ntime-outs voor aanvragen, sequentiële peilingen en gezuiverde apparaat-ID's toegevoegd",
+        "fr": "a traduit README et admin UI en anglais et ajouté les traductions i18n\najout de l'état « inaccessible » avec le rôle « indicator.maintenance.unreach`\najout de délais de demande, de sondages séquentiels et d'ID d'appareil nettoyés",
+        "it": "ha tradotto README e admin UI in inglese e aggiunto traduzioni i18n\naggiunto stato irraggiungibile con ruolo indicator.maintenance.unreach\nha aggiunto timeout per le richieste, polling sequenziali e ID sanificati",
+        "es": "tradujo README y la UI de administrador al inglés y añadió traducciones de i18n\nañadió el estado «inalcanzable» con el rol «indicator.maintenance.unreach»\nañadió tiempos de espera de solicitud, sondeo secuencial e identificadores de dispositivos",
+        "pl": "przetłumaczył README i interfejs administratora na język angielski i dodał tłumaczenia i18n\ndodano stan `unreachable` z rolą `indicator.mainance.unreach`\ndodano limity czasu żądania, sekwencyjne ankietowanie i zdezynfekowane identyfikatory urządzeń",
+        "uk": "переклав README та інтерфейс адміністратора на англійську мову та додав переклади i18n\nдодано стан `недосяжний` з роллю `індикатора.обслуговування.unreach`\nдодано тайм-аути запитів, послідовне опитування та санітарні ідентифікатори пристроїв",
+        "zh-cn": "将 README 和管理界面翻译成英文并添加了 i18n 翻译\n添加了角色为 “indicator.maintenance.unreach” 的 “无法访问” 状态\n增加了请求超时、顺序轮询和经过消毒的设备 ID"
+      },
       "0.1.13": {
         "en": "fixed API_BASE URL",
         "de": "feste API_BASE URL",
@@ -80,19 +93,6 @@
         "pl": "Dodano zrzuty ekranu do README",
         "uk": "Додано скріншоти до README",
         "zh-cn": "在 README 中添加了截图"
-      },
-      "0.1.7": {
-        "en": "Some bug fixes and added several data points",
-        "de": "Einige Bugfixes sowie mehrere DP hinzugefügt",
-        "ru": "Некоторые исправления ошибок и добавлено несколько точек данных",
-        "pt": "Algumas correções de bugs e adição de vários pontos de dados",
-        "nl": "Enkele bugfixes en meerdere datapunten toegevoegd",
-        "fr": "Quelques corrections de bogues et ajout de plusieurs points de données",
-        "it": "Alcune correzioni di bug e aggiunti diversi punti dati",
-        "es": "Algunas correcciones de errores y se agregaron varios puntos de datos",
-        "pl": "Kilka poprawek błędów i dodano kilka punktów danych",
-        "uk": "Деякі виправлення помилок та додано кілька точок даних",
-        "zh-cn": "一些错误修复并添加了多个数据点"
       }
     },
     "titleLang": {
