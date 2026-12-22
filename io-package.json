@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.11",
+    "version": "0.1.12",
     "news": {
+      "0.1.12": {
+        "en": "fixed state roles for read-only objects.",
+        "de": "Feste Rollen für schreibgeschützte Objekte.",
+        "ru": "роли фиксированных состояний для объектов, доступных только для чтения.",
+        "pt": "funções fixas para objetos só de leitura.",
+        "nl": "vaste statusrollen voor objecten die alleen kunnen worden gelezen.",
+        "fr": "rôles fixes pour les objets en lecture seule.",
+        "it": "ruoli fissi per oggetti di sola lettura.",
+        "es": "roles de estado fijos para objetos de solo lectura",
+        "pl": "stałe role stanu dla obiektów tylko do odczytu.",
+        "uk": "фіксовані ролі стану для об'єктів лише для читання.",
+        "zh-cn": "只读对象的固定状态角色。"
+      },
       "0.1.11": {
         "en": "fixed mocha path in package.json test scripts",
         "de": "Mokka-Pfad in package.json-Testskripten behoben",
@@ -69,19 +82,6 @@
         "zh-cn": "一些错误修复并添加了多个数据点"
       },
       "0.1.5": {
-        "en": "added integration tests and fixed syntax error",
-        "de": "neue Integrationstests und Syntaxfehler behoben",
-        "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
-        "pt": "mais testes de integração e erro de sintaxe",
-        "nl": "integratietests toegevoegd en syntaxisfout opgelost",
-        "fr": "tests d'intégration ajoutés et erreur de syntaxe corrigée",
-        "it": "test di integrazione aggiunti e sintassi fissa",
-        "es": "añadió pruebas de integración y corrigió error de sintaxis",
-        "pl": "dodano testy integracyjne i naprawiono błąd składni",
-        "uk": "додані тести інтеграції та виправлена помилка синтаксису",
-        "zh-cn": "添加了集成测试并修复了语法错误"
-      },
-      "0.1.4": {
         "en": "added integration tests and fixed syntax error",
         "de": "neue Integrationstests und Syntaxfehler behoben",
         "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",

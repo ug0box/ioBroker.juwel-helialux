@@ -28,7 +28,7 @@ Adapter to integrate **MyJUWEL Cloud** devices into ioBroker.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS** 
+### 0.1.12 (2026-12-22) 
 - (ug0box) fixed state roles for read-only objects.
 
 ### 0.1.11 (2026-12-21)
