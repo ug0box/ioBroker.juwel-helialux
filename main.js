@@ -3,6 +3,7 @@
 const { Adapter } = require("@iobroker/adapter-core");
 
 const API_BASE = "https://app-api.prod.qconnex.io";
+const REQUEST_TIMEOUT_MS = 10000;
 
 class JuwelHeliaLux extends Adapter {
     constructor(options = {}) {
@@ -16,6 +17,7 @@ class JuwelHeliaLux extends Adapter {
         this.pollInterval = 30000;
         this.devices = {};
         this.createdObjects = new Set();
+        this.isUnloading = false;
 
         this.on("ready", this.onReady.bind(this));
         this.on("unload", this.onUnload.bind(this));
@@ -28,22 +30,25 @@ class JuwelHeliaLux extends Adapter {
             return;
         }
 
-        this.pollInterval = Math.max(10, Number(this.config.pollInterval) || 30) * 1000;
+        const rawInterval = Number(this.config.pollInterval) || 30;
+        this.pollInterval = Math.min(Math.max(rawInterval, 10), 300) * 1000;
 
         try {
             await this.login();
             await this.discoverDevices();
-            this.startPolling();
         } catch (err) {
-            this.log.error(`Initialization failed: ${err.message}`);
+            this.log.error(`Initialization failed: ${err.message}. Will retry automatically.`);
             await this.setStateAsync("info.connection", false, true);
         }
+
+        this.startPolling();
     }
 
     async onUnload(callback) {
+        this.isUnloading = true;
         try {
             if (this.pollTimer) {
-                this.clearInterval(this.pollTimer);
+                this.clearTimeout(this.pollTimer);
                 this.pollTimer = null;
             }
             await this.setStateAsync("info.connection", false, true);
@@ -51,6 +56,12 @@ class JuwelHeliaLux extends Adapter {
         } catch (e) {
             callback();
         }
+    }
+
+    sanitizeId(rawId) {
+        return String(rawId)
+            .replace(this.FORBIDDEN_CHARS, "_")
+            .replace(/\s+/g, "_");
     }
 
     async login() {
@@ -61,7 +72,8 @@ class JuwelHeliaLux extends Adapter {
                 email: this.config.email,
                 password: this.config.password,
                 environmentName: "Juwel"
-            })
+            }),
+            signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
         });
         if (!response.ok) {
             throw new Error(`Login failed (${response.status})`);
@@ -76,9 +88,13 @@ class JuwelHeliaLux extends Adapter {
     }
 
     async discoverDevices() {
+        if (!this.accessToken) {
+            await this.login();
+        }
         const response = await fetch(`${API_BASE}/device`, {
             method: "GET",
-            headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" }
+            headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" },
+            signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
         });
         if (!response.ok) {
             throw new Error(`Device discovery failed (${response.status})`);
@@ -88,36 +104,67 @@ class JuwelHeliaLux extends Adapter {
 
         this.devices = {};
         for (const item of list) {
-            const id = item.cloudDeviceId || item.id;
-            if (!id) continue;
+            const rawId = item.cloudDeviceId || item.id;
+            if (!rawId) continue;
+            const id = this.sanitizeId(rawId);
             const name = item.name || item.deviceName || id;
-            this.devices[id] = { id, name, type: item.type || "device" };
+            this.devices[id] = { id, cloudDeviceId: String(rawId), name };
 
             await this.setObjectNotExistsAsync(id, {
                 type: "device",
                 common: { name },
-                native: { cloudDeviceId: id }
+                native: { cloudDeviceId: String(rawId) }
             });
         }
         this.log.info(`Discovered ${Object.keys(this.devices).length} MyJUWEL device(s)`);
     }
-
     startPolling() {
         if (this.pollTimer) {
-            this.clearInterval(this.pollTimer);
+            this.clearTimeout(this.pollTimer);
+            this.pollTimer = null;
         }
-        this.pollAllDevices();
-        this.pollTimer = this.setInterval(() => this.pollAllDevices(), this.pollInterval);
+
+        const runCycle = async () => {
+            if (this.isUnloading) return;
+            try {
+                await this.pollAllDevices();
+            } finally {
+                if (!this.isUnloading) {
+                    this.pollTimer = this.setTimeout(runCycle, this.pollInterval);
+                }
+            }
+        };
+
+        runCycle();
     }
 
     async pollAllDevices() {
+        try {
+            if (!this.accessToken) {
+                await this.login();
+            }
+            if (Object.keys(this.devices).length === 0) {
+                await this.discoverDevices();
+            }
+        } catch (err) {
+            this.log.warn(`Cloud connection failed: ${err.message}`);
+            await this.setStateAsync("info.connection", false, true);
+            return;
+        }
+
+        let anySuccess = false;
         for (const device of Object.values(this.devices)) {
             try {
-                const state = await this.fetchDeviceState(device.id);
+                const state = await this.fetchDeviceState(device.cloudDeviceId);
                 await this.updateDeviceStates(device, state);
+                anySuccess = true;
             } catch (err) {
                 this.log.warn(`Failed to poll ${device.name}: ${err.message}`);
             }
+        }
+
+        if (Object.keys(this.devices).length > 0) {
+            await this.setStateAsync("info.connection", anySuccess, true);
         }
     }
 
@@ -125,13 +172,15 @@ class JuwelHeliaLux extends Adapter {
         if (!this.accessToken) await this.login();
         let response = await fetch(`${API_BASE}/device/${cloudDeviceId}/state`, {
             method: "GET",
-            headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" }
+            headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" },
+            signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
         });
         if (response.status === 401) {
             await this.login();
             response = await fetch(`${API_BASE}/device/${cloudDeviceId}/state`, {
                 method: "GET",
-                headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" }
+                headers: { "Authorization": `Bearer ${this.accessToken}`, "Accept": "application/json" },
+                signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
             });
         }
         if (!response.ok) {
@@ -159,14 +208,16 @@ class JuwelHeliaLux extends Adapter {
         const elapsed = Math.max(0, s[rawKey]);
         const remaining = Math.max(0, intervalDays - elapsed);
         const percent = Math.floor((remaining / intervalDays) * 100);
-        await this.upsertState(`${base}.${rawKey}`, `${label} – Tage seit Wartung`, "number", "value", "d", elapsed);
-        await this.upsertState(`${base}.${rawKey}_remaining_days`, `${label} – Tage verbleibend`, "number", "value", "d", remaining);
-        await this.upsertState(`${base}.${rawKey}_percent`, `${label} – Intervall verbleibend`, "number", "value", "%", percent);
+        await this.upsertState(`${base}.${rawKey}`, `${label} – Days since maintenance`, "number", "value", "d", elapsed);
+        await this.upsertState(`${base}.${rawKey}_remaining_days`, `${label} – Days remaining`, "number", "value", "d", remaining);
+        await this.upsertState(`${base}.${rawKey}_percent`, `${label} – Interval remaining`, "number", "value", "%", percent);
     }
 
     async updateDeviceStates(device, s) {
         const base = device.id;
-        await this.upsertState(`${base}.connected`, "Connected", "boolean", "indicator.connected", "", Boolean(s.connected));
+        const isConnected = Boolean(s.connected);
+        await this.upsertState(`${base}.connected`, "Connected", "boolean", "indicator", "", isConnected);
+        await this.upsertState(`${base}.unreachable`, "Unreachable", "boolean", "indicator.maintenance.unreach", "", !isConnected);
         if (s.lastActivityTime) await this.upsertState(`${base}.lastActivityTime`, "Last Activity", "string", "date", "", String(s.lastActivityTime));
         if (s.wifi_parameters && typeof s.wifi_parameters.rssi === "number") {
             await this.upsertState(`${base}.rssi`, "WiFi Signal", "number", "value.rssi", "dBm", s.wifi_parameters.rssi);
@@ -226,7 +277,6 @@ class JuwelHeliaLux extends Adapter {
                 await this.setStateChangedAsync(tempId, s.h2o_temp / 10, true);
             }
         }
-
         await this.upsertServiceInterval(device, s, "clean_pump", "Clean Pump", Number(this.config.cleanPumpIntervalDays) || 30);
         await this.upsertServiceInterval(device, s, "impeller", "Impeller", Number(this.config.impellerIntervalDays) || 365);
 
