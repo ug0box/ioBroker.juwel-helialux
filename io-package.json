@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "juwel-helialux",
-    "version": "0.1.12",
+    "version": "0.1.13",
     "news": {
+      "0.1.13": {
+        "en": "fixed API_BASE URL",
+        "de": "feste API_BASE URL",
+        "ru": "фиксированный URL-адрес API_BASE",
+        "pt": "URL API_BASE fixa",
+        "nl": "vaste API_BASE-URL",
+        "fr": "URL API_BASE fixe",
+        "it": "URL API_BASE fisso",
+        "es": "URL API_BASE fija",
+        "pl": "poprawiony adres URL API_BASE",
+        "uk": "фіксована URL-адреса API_BASE",
+        "zh-cn": "固定的 API_BASE 网址"
+      },
       "0.1.12": {
         "en": "fixed state roles for read-only objects.",
         "de": "Feste Rollen für schreibgeschützte Objekte.",
@@ -80,19 +93,6 @@
         "pl": "Kilka poprawek błędów i dodano kilka punktów danych",
         "uk": "Деякі виправлення помилок та додано кілька точок даних",
         "zh-cn": "一些错误修复并添加了多个数据点"
-      },
-      "0.1.5": {
-        "en": "added integration tests and fixed syntax error",
-        "de": "neue Integrationstests und Syntaxfehler behoben",
-        "ru": "добавлены интеграционные тесты и исправлена синтаксическая ошибка",
-        "pt": "mais testes de integração e erro de sintaxe",
-        "nl": "integratietests toegevoegd en syntaxisfout opgelost",
-        "fr": "tests d'intégration ajoutés et erreur de syntaxe corrigée",
-        "it": "test di integrazione aggiunti e sintassi fissa",
-        "es": "añadió pruebas de integración y corrigió error de sintaxis",
-        "pl": "dodano testy integracyjne i naprawiono błąd składni",
-        "uk": "додані тести інтеграції та виправлена помилка синтаксису",
-        "zh-cn": "添加了集成测试并修复了语法错误"
       }
     },
     "titleLang": {
