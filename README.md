@@ -46,8 +46,6 @@ Open the adapter instance settings in ioBroker and configure the following param
 - (ug0box) added `unreachable` state with role `indicator.maintenance.unreach`
 - (ug0box) added request timeouts, sequential polling, and sanitized device IDs
 
-### 0.1.13 (2026-12-22)
-
 ### 0.1.13 (2026-12-22) 
 - (ug0box) fixed API_BASE URL
 
@@ -59,33 +57,6 @@ Open the adapter instance settings in ioBroker and configure the following param
 
 ### 0.1.10 (2026-12-21)
 - (ug0box) updated @iobroker/testing dependency and adapter icon
-
-### 0.1.9 (2026-12-21)
-- (ug0box) updated adapter metadata for repository check
-
-### 0.1.8 (2026-12-21)
-- (ug0box) added screenshots to README
-
-### 0.1.7 (2026-12-21)
-- (ug0box) added several bug fixes and data points
-
-### 0.1.5 (2026-12-05)
-* (ug0box) added integration tests and fixed syntax error
-
-### 0.1.4 (2026-12-05)
-* (ug0box) added integration tests and fixed syntax error
-
-### 0.1.3 (2026-12-05)
-* (ug0box) added integration tests and fixed syntax error
-
-### 0.1.2 (2026-12-05)
-* (ug0box) fixed timer handling and updated adapter metadata for repository check
-
-### 0.1.1 (2026-12-05)
-* (ug0box) updated README installation instructions
-
-### 0.1.0 (2026-12-05)
-* (ug0box) initial release
 
 ## License
 Licensed under the [Apache License, Version 2.0](LICENSE).

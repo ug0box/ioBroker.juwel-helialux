@@ -55,20 +55,7 @@
         "uk": "виправлений шлях мокко в тестових скриптах package.json",
         "zh-cn": "修复了 package.json 测试脚本中的摩卡路径"
       },
-      "0.1.10": {
-        "en": "updated @iobroker/testing dependency and adapter icon",
-        "de": "@iobroker /testing Dependance und Adaptersymbol aktualisiert",
-        "ru": "обновлена зависимость @iobroker /testing и значок адаптера",
-        "pt": "atualizou a dependência @iobroker /testing e o ícone",
-        "nl": "bijgewerkt @iobroker /testafhankelijkheid en adapterpictogram",
-        "fr": "icône @iobroker /testing mise à jour de la dépendance et de l'adaptateur",
-        "it": "Dipendenza @iobroker /testing e icona adattatore",
-        "es": "actualizó el icono de dependencia y adaptador @iobroker /testing",
-        "pl": "zaktualizowano @iobroker /testowanie zależności i ikony adaptera",
-        "uk": "оновлено @iobroker /тестування залежності та значок адаптера",
-        "zh-cn": "已更新 @iobroker /testing 依赖项和适配器图标"
-      },
-      "0.1.9": {
+        "0.1.9": {
         "en": "updated adapter metadata for repository check",
         "de": "Adaptermetadaten für Repository-Check aktualisiert",
         "ru": "обновленные метаданные адаптера для проверки репозитория",

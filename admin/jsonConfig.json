@@ -1,5 +1,5 @@
 {
-  "i18n": {
+  "i18n": true {
     "Main configuration": {
       "en": "Main configuration",
       "de": "Hauptkonfiguration",
